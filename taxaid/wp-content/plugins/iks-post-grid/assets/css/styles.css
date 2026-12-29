@@ -1,0 +1,392 @@
+/**
+ * Contains main CSS for plugin.
+ */
+
+/* main plugin output wrap */
+.iks {
+    width: 100%;
+    margin: 10px 0 25px 0;
+}
+
+.iks-reveal-after {
+    opacity: 0;
+    -webkit-transition: opacity 500ms;
+    -moz-transition: opacity 500ms;
+    -ms-transition: opacity 500ms;
+    -o-transition: opacity 500ms;
+    transition: opacity 500ms;
+}
+
+.iks-reveal-after.animated {
+    opacity: 1;
+}
+
+.iks-no-posts-found {
+    font-size: 17px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.iks-posts-wrap {
+    width: 100%;
+    clear: both !important;
+    display: inline-block;
+}
+
+.iks-inside-posts-wrap {
+    width: 100%;
+}
+
+/* main post wrap */
+.iks-single-wrap {
+    box-sizing: border-box;
+    position: relative;
+    float: left;
+    vertical-align: top;
+}
+
+/* taxonomies sort */
+.iks-sort.dropdown {
+    height: auto;
+    min-height: 35px;
+}
+
+.iks-all-sorts-wrap {
+    vertical-align: middle;
+}
+
+.iks-sort-link text {
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+.iks .iks-single-sort-wrap {
+    line-height: 1.2;
+}
+
+.iks-sort-label {
+    margin: 0 5px 5px 0;
+}
+
+.iks .iks-sort.list {
+    margin-top: 0;
+    margin-bottom: 0;
+    list-style: none;
+}
+
+.iks .iks-sort-item {
+    display: inline-block;
+    margin: 0;
+}
+
+.iks .iks-sort-link, .iks-inside-wrap {
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+    transition: all 0.4s ease;
+    display: block;
+}
+
+.iks .iks-taxonomy-sort-link:hover,
+.iks .iks-meta-sort-link:hover {
+    text-decoration: none;
+}
+
+.iks-transparent {
+    opacity: 0;
+}
+.iks-hide {
+    display: none !important;
+}
+
+/* image */
+.iks-image {
+    line-height: 0;
+    overflow: hidden;
+    margin: auto;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+    transition: all 0.4s ease;
+    display: block;
+    background-repeat: no-repeat !important;
+    position: relative;
+}
+
+a.iks-image.image-not-found, a.iks-image.image-not-found:hover {
+    background-size: 100% 100% !important;
+    -moz-background-size: 100% 100% !important;
+}
+
+.iks-modal {
+    display: none;
+}
+.iks-image-is-modal {
+    cursor: pointer;
+}
+
+.iks-img {
+    width: 100%;
+}
+
+.iks-image-wrap {
+    position: relative;
+    -webkit-transition: all 0.4s ease;
+    -moz-transition: all 0.4s ease;
+    -ms-transition: all 0.4s ease;
+    -o-transition: all 0.4s ease;
+    transition: all 0.4s ease;
+}
+
+/* Image zoom icon */
+.iks-image-wrap:hover .iks-image-icon-wrap {
+    opacity: 1 !important;
+}
+
+.iks-image-icon-wrap {
+    z-index: 2;
+    opacity: 0;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+.iks-image-icon {
+    margin: auto !important;
+}
+
+/* Image overlay */
+.iks-image-overlay {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* description */
+.iks-desc {
+}
+
+/* title */
+.iks-inside-wrap {
+    z-index: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.iks-inside-wrap:hover {
+    z-index: 2;
+}
+
+/* info block */
+.iks-info-block {
+    display: inline-block;
+    margin: 4px;
+}
+
+/* default padding and margin */
+.iks-title-wrap,
+.iks-info-wrap,
+.iks-custom-fields-wrap,
+.iks-content-preview-wrap,
+.iks-all-taxonomies-wrap {
+    padding: 8px 10px;
+}
+
+.iks i,
+.iks-author-label,
+.iks-comments-label,
+.iks-date-label,
+.iks-taxonomy-text {
+    margin-right: 5px;
+}
+
+/* taxonomies */
+.iks-taxonomies-wrap {
+    margin-bottom: 7px;
+}
+
+.iks-taxonomies-label {
+    margin-bottom: 5px;
+}
+
+.iks .iks-taxonomies-list {
+    margin: 0;
+    list-style: none;
+}
+
+.iks .iks-taxonomies-item {
+    margin: 0;
+    display: inline-block;
+}
+
+.iks-taxonomy-text {
+    display: block;
+}
+
+/* content preview */
+.iks-read-more {
+    display: inline-block;
+}
+
+/* custom fields */
+.iks .iks-custom-fields-list {
+    margin: 0 !important;
+}
+
+.iks .iks-custom-fields-item {
+    list-style: none;
+    margin: 4px;
+}
+
+.iks .iks-custom-fields-item:last-child {
+    margin-bottom: 0;
+}
+
+.iks-custom-fields-delimiter {
+    margin-right: 3px;
+}
+
+.iks-custom-fields-value {
+    margin: 0 3px;
+}
+
+/* post link button */
+.iks-button-wrap {
+    width: 100%;
+    z-index: 2;
+    position: relative;
+}
+
+.iks-button {
+    display: inline-block;
+    -webkit-transition: all 200ms ease-in;
+    -moz-transition: all 200ms ease-in;
+    -o-transition: all 200ms ease-in;
+    transition: all 200ms ease-in;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.iks-button:hover {
+    z-index: 2;
+    text-decoration: none;
+}
+
+i#icon_button {
+    vertical-align: middle;
+}
+
+/* pagination */
+.iks-pagination-wrap {
+    width: 100%;
+    text-align: center;
+    clear: both;
+}
+
+.iks-pagination-list {
+    margin: 0 !important;
+}
+
+.iks-pagination-item {
+    display: inline-block;
+    margin: 0;
+}
+
+.iks-pagination-item > a {
+    -webkit-transition: all 200ms ease-in;
+    -moz-transition: all 200ms ease-in;
+    -o-transition: all 200ms ease-in;
+    transition: all 200ms ease-in;
+    position: relative;
+    line-height: 1.5;
+}
+
+.iks-pagination-item > a:hover {
+    z-index: 1;
+}
+
+.iks-pagination-item.selected a,
+.iks-pagination-item.selected a:hover {
+    z-index: 2;
+    cursor: default;
+}
+
+.iks-classic-pagination-link {
+    display: block;
+    margin-left: -1px;
+}
+
+/* load more */
+.iks-load-more-button {
+    cursor: pointer;
+    display: inline-block;
+    -webkit-transition: all 200ms ease-in;
+    -moz-transition: all 200ms ease-in;
+    -o-transition: all 200ms ease-in;
+    transition: all 200ms ease-in;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.iks-load-more-button:hover {
+    z-index: 2;
+}
+
+.iks-loading-icon {
+    padding: 0 !important;
+    margin-left: 5px !important;
+}
+
+/* WooCommerce */
+.iks-price-line-through {
+    text-decoration: line-through !important;
+}
+
+.iks-woo-line {
+    vertical-align: middle;
+}
+
+/* Modal image */
+.iks-modal.modal.in .modal-dialog {
+    padding-top: 10px;
+}
+
+.iks-modal .modal-header {
+    padding: 20px;
+}
+
+.iks-modal-image {
+    border-radius: 0;
+    width: 100%;
+    height: auto;
+}
+
+.iks-modal-title {
+    color: #000;
+    font-size: 17px;
+}
+
+.iks-modal-close {
+    float: right;
+    text-align: center;
+    padding: 12px 12px 10px 12px;
+    margin: -10px 0;
+    border: 1px solid #ddd;
+    color: #444 !important;
+    line-height: 1;
+    border-radius: 55px !important;
+    cursor: pointer;
+    font-size: 15px !important;
+}
+
+.iks-modal-close:hover {
+    background: #ddd !important;
+}
