@@ -1,0 +1,17 @@
+@charset "utf-8";
+/*
+ Theme Name:   Divi Child
+ Theme URI:    /clean-copy/melletts/Divi/
+ Description:  Divi Child Theme
+ Author:       Cathal Quinn
+ Author URI:   http://wwww.mellettsemporium.com
+ Template:     Divi
+ Version:      1.0.0
+ Tags:         light, dark, two-columns, right-sidebar, responsive-layout, accessibility-ready
+ Text Domain:  elegant-Divi-child
+*/
+
+@import url("../Divi/style.css");
+
+/* =Theme customization starts here
+-------------------------------------------------------------- */
